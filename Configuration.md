@@ -12,3 +12,17 @@ augroup my-lspsaga
   autocmd FileType LspsagaRename call s:lspsaga_rename()
 augroup END
 ```
+
+## Output the result of rename to quickfix
+
+![lspsaga_rename_output_qflist](https://user-images.githubusercontent.com/16581287/153745565-6eabfb1a-19da-4170-add0-5de1965ab9d6.gif)
+
+```lua
+require 'lspsaga'.setup {
+  ...
+  rename_output_qflist = {
+    enable = true,
+    auto_open_qflist = true
+  }
+}
+```
