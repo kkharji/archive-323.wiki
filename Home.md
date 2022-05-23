@@ -88,8 +88,8 @@ nnoremap <silent><leader>cc <cmd>lua
 require'lspsaga.diagnostic'.show_cursor_diagnostics()<CR>
 
 -- jump diagnostic
-nnoremap <silent> [e <cmd>lua require'lspsaga.diagnostic'.lsp_jump_diagnostic_prev()<CR>
-nnoremap <silent> ]e <cmd>lua require'lspsaga.diagnostic'.lsp_jump_diagnostic_next()<CR>
+nnoremap <silent> [e <cmd>lua require 'lspsaga.diagnostic'.navigate("prev"))<CR>
+nnoremap <silent> ]e <cmd>lua require 'lspsaga.diagnostic'.navigate("next")<CR>
 -- or use command
 nnoremap <silent> [e :Lspsaga diagnostic_jump_next<CR>
 nnoremap <silent> ]e :Lspsaga diagnostic_jump_prev<CR>
