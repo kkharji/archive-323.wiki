@@ -106,3 +106,7 @@ tnoremap <silent> <A-d> <C-\><C-n>:lua require('lspsaga.floaterm').close_float_t
 nnoremap <silent> <A-d> :Lspsaga open_floaterm<CR>
 tnoremap <silent> <A-d> <C-\><C-n>:Lspsaga close_floaterm<CR>
 ```
+
+### Color schemes that support Lspsaga
+* https://github.com/catppuccin/nvim
+* https://github.com/glepnir/zephyr-nvim
